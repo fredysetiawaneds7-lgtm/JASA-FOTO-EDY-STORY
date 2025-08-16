@@ -1,0 +1,201 @@
+style.css
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px 0;
+}
+
+/* Hero */
+.hero {
+    background: url('GAMBAR\ 2.jpg') center/cover no-repeat;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    top:0; left:0; width:100%; height:100%;
+    background-color: rgba(0,0,0,0.5);
+}
+
+.hero-text {
+    position: relative;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.5em;
+    margin-bottom: 30px;
+}
+
+.btn {
+    text-decoration: none;
+    background: #007bff;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-size: 1.2em;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+/* Section Background */
+.section-bg {
+    background: #f4f4f4;
+}
+
+/* Sections */
+section {
+    padding: 50px 0;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+/* Portofolio */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    
+}/* Portofolio Full Width Grid - Ukuran lebih besar */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* ukuran minimum lebih besar */
+    gap: 20px; /* jarak antar foto lebih lega */
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 350px; /* tinggi lebih besar */
+    display: block;
+    border-radius: 10px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+/* Efek hover */
+.gallery-item img:hover {
+    transform: scale(1.05);
+}
+
+
+/* Tabel Harga */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #030303;
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+}
+
+th {
+    background: #ff7300;
+    color: white;
+}
+
+/* Kontak */
+#kontak p, #kontak a {
+    text-align: center;
+    font-size: 1.1em;
+    margin: 10px 0;
+    color: #333;
+    text-decoration: none;
+}
+
+#kontak a:hover {
+    color: #007bff;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+/* Ucapan / Testimonial */
+.ucapan-bg {
+    background: url('ucapan-bg.jpg') center/cover no-repeat; /* bisa ganti dengan foto latar */
+    color: rgb(255, 255, 255);
+    position: relative;
+    padding: 50px 0;
+}
+
+.ucapan-bg::after {
+    content: "";
+    position: absolute;
+    top:0; left:0; width:100%; height:100%;
+    background-color: rgba(9, 95, 255, 0.5); /* overlay supaya teks terbaca */
+}
+
+.ucapan-bg .container {
+    position: relative;
+    z-index: 1;
+}
+
+/* Testimonial styling */
+.testimonials {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    text-align: center;
+}
+
+.testimonial {
+    background: rgba(48, 48, 48, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.testimonial p {
+    font-size: 1.1em;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+.testimonial h4 {
+    font-size: 1em;
+    font-weight: bold;
+    color: #fff;
+}
